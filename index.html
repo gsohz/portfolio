@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriel Souza: automação, dados e IA</title>
+  <meta name="description" content="Descubro o que rouba o seu tempo e automatizo processos, com dados e IA, para o problema se resolver sozinho.">
+  <meta name="theme-color" content="#04122b">
+  <meta property="og:title" content="Gabriel Souza: automação, dados e IA">
+  <meta property="og:description" content="Descubro o que rouba o seu tempo e automatizo processos, com dados e IA, para o problema se resolver sozinho.">
+  <meta property="og:url" content="https://gsohz.github.io/portfolio/">
+  <meta property="og:image" content="https://gsohz.github.io/portfolio/img/previa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="cenas.js"></script>
+  <script src="palco.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="topo">
+    <div class="faixa">
+      <a class="nome" href="#inicio">Gabriel Souza</a>
+      <nav aria-label="Seções">
+        <a href="#como">Como faço</a>
+        <a href="#impacto">Casos</a>
+        <a href="#carreira">Carreira</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+    <div class="avanco" aria-hidden="true"></div>
+  </header>
+
+  <div class="abertura" id="inicio">
+    <canvas id="luz" aria-hidden="true"></canvas>
+    <div class="faixa duas">
+      <div class="fala">
+        <h1>O que levava dias, comigo leva <em>minutos.</em></h1>
+        <p>Sou Gabriel Souza. Descubro o que rouba o seu tempo e automatizo processos, com dados e IA, para o problema se resolver sozinho.</p>
+      </div>
+      <figure class="envio">
+        <div class="janela" id="envio" aria-hidden="true">
+          <div class="barra"><span>Envio de dados</span><b id="relogio">29 min</b></div>
+          <ul class="arquivos"><li style="--i:0"><span>Arquivo 01</span><i></i><b>enviado</b></li><li style="--i:1"><span>Arquivo 02</span><i></i><b>enviado</b></li><li style="--i:2"><span>Arquivo 03</span><i></i><b>enviado</b></li><li style="--i:3"><span>Arquivo 04</span><i></i><b>enviado</b></li><li style="--i:4"><span>Arquivo 05</span><i></i><b>enviado</b></li><li style="--i:5"><span>Arquivo 06</span><i></i><b>enviado</b></li></ul>
+          <p class="fim">Tudo enviado</p>
+        </div>
+        <figcaption><strong>Demonstração de um caso real:</strong> o envio tomava cerca de 8 horas. Automatizei, e hoje leva menos de 30 minutos.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <main id="conteudo">
+    <section class="jornada" id="como">
+      <div class="faixa">
+        <h2 class="titulo">Se alguém repete a mesma tarefa toda semana, eu quero saber por quê</h2>
+        <div class="trilho">
+          <div class="palco-fixo" aria-hidden="true">
+            <div class="mesa" id="mesa" data-passo="0">
+              <div class="janela solta s1"><div class="barra"><span>Planilha final v3</span></div><div class="grade"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+              <div class="janela solta s2"><div class="barra"><span>Sistema</span></div><div class="campos"><i></i><i></i><i></i></div></div>
+              <div class="janela solta s3"><div class="barra"><span>Mensagem</span></div><p>Consegue me mandar o número deste mês?</p></div>
+              <div class="janela solta s4"><div class="barra"><span>Outra planilha</span></div><div class="grade"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+              <div class="janela base-unica"><div class="barra"><span>Base única</span><b class="estado"></b></div><ul><li style="--i:0"><span>Vendas</span><i style="--w:82%"></i><b></b></li><li style="--i:1"><span>Custos</span><i style="--w:58%"></i><b></b></li><li style="--i:2"><span>Equipe</span><i style="--w:70%"></i><b></b></li><li style="--i:3"><span>Horas</span><i style="--w:46%"></i><b></b></li><li style="--i:4"><span>Contratos</span><i style="--w:64%"></i><b></b></li></ul></div>
+              <div class="janela painel"><div class="barra"><span>Painel do mês</span></div><div class="colunas"><i style="--i:0;--h:38%"></i><i style="--i:1;--h:46%"></i><i style="--i:2;--h:42%"></i><i style="--i:3;--h:58%"></i><i style="--i:4;--h:54%"></i><i style="--i:5;--h:69%"></i><i style="--i:6;--h:78%"></i><i style="--i:7;--h:94%"></i></div><div class="rodape-painel"><span class="aprovar"><em>Aprovar</em><em>Aprovado</em><svg class="seta" viewBox="0 0 24 24"><path d="M4 2l15 11-7 1.200L8.500 21z"/></svg></span></div></div>
+            </div>
+          </div>
+          <ol class="passos">
+            <li><h3>O trabalho está espalhado</h3><p>Um pedaço na planilha, outro no sistema, outro na cabeça de alguém. Converso com quem faz, identifico o processo e mostro onde o tempo se perde.</p></li>
+            <li><h3>Eu junto tudo num lugar só</h3><p>Dados de sistemas diferentes viram uma base única. Todo mundo decide olhando para o mesmo número.</p></li>
+            <li><h3>O repetitivo sai da mão da pessoa</h3><p>Automatizo o processo com Python, dados e IA. Montar, conferir e enviar deixam de tomar o dia da equipe.</p></li>
+            <li><h3>O resultado fica fácil de ler</h3><p>Entrego um painel simples. Quem decide bate o olho e entende.</p></li>
+            <li><h3>E sobra tempo para decidir</h3><p>A equipe para de copiar e conferir, e usa o dia para pensar e escolher melhor.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="impacto" class="impacto">
+      <div class="faixa">
+        <h2 class="titulo">O que trava o seu dia?</h2>
+        <p class="guia">Escolha um problema. São casos reais que eu resolvi em empresas. As telas usam dados de exemplo.</p>
+        <ul class="casos" id="casos">
+          <li class="caso">
+            <h3><button type="button" aria-expanded="true" aria-controls="caso0">Montar o mesmo relatório todo mês</button></h3>
+            <div class="cena-caso" id="caso0">
+              <p class="ganho">A apresentação da diretoria fica pronta em minutos</p>
+              <div class="demo" aria-hidden="true"><div class="slides"><div style="--i:0"><b></b><i style="--h:40%"></i><i style="--h:65%"></i><i style="--h:90%"></i></div><div style="--i:1"><b></b><i style="--h:80%"></i><i style="--h:55%"></i><i style="--h:70%"></i></div><div style="--i:2"><b></b><i style="--h:50%"></i><i style="--h:75%"></i><i style="--h:60%"></i></div><div style="--i:3"><b></b><i style="--h:35%"></i><i style="--h:60%"></i><i style="--h:95%"></i></div></div><p class="selo">Pronta para revisão</p></div>
+              <ol><li><strong>Chega</strong> Os números do mês, já conferidos</li><li><strong>O sistema faz</strong> A IA monta a apresentação da diretoria</li><li><strong>Sai</strong> A equipe só revisa e aprova</li></ol>
+            </div>
+          </li>
+          <li class="caso">
+            <h3><button type="button" aria-expanded="true" aria-controls="caso1">Ler uma pilha de currículos</button></h3>
+            <div class="cena-caso" id="caso1">
+              <p class="ganho">A triagem que levava dias sai em minutos</p>
+              <div class="demo" aria-hidden="true"><ul class="cvs"><li class="sim" style="--i:0"><b></b><span>Currículo 1</span><em>combina</em></li><li class="nao" style="--i:1"><b></b><span>Currículo 2</span><em></em></li><li class="sim" style="--i:2"><b></b><span>Currículo 3</span><em>combina</em></li><li class="nao" style="--i:3"><b></b><span>Currículo 4</span><em></em></li><li class="sim" style="--i:4"><b></b><span>Currículo 5</span><em>combina</em></li></ul><p class="selo">Esperando a revisão de uma pessoa</p></div>
+              <ol><li><strong>Chega</strong> Todos os currículos da vaga</li><li><strong>O sistema faz</strong> A IA ajuda na triagem</li><li><strong>Sai</strong> Uma pessoa revisa e aprova</li></ol>
+            </div>
+          </li>
+          <li class="caso">
+            <h3><button type="button" aria-expanded="true" aria-controls="caso2">Descobrir o erro tarde demais</button></h3>
+            <div class="cena-caso" id="caso2">
+              <p class="ganho">4 horas a menos de retrabalho por semana</p>
+              <div class="demo" aria-hidden="true"><ol class="rondas"><li class="" style="--i:0"><b></b><span>00h</span></li><li class="" style="--i:1"><b></b><span>03h</span></li><li class="" style="--i:2"><b></b><span>06h</span></li><li class="" style="--i:3"><b></b><span>09h</span></li><li class="" style="--i:4"><b></b><span>12h</span></li><li class="falha" style="--i:5"><b></b><span>15h</span></li><li class="" style="--i:6"><b></b><span>18h</span></li><li class="" style="--i:7"><b></b><span>21h</span></li></ol><p class="aviso">Falha encontrada na checagem das 15h.</p></div>
+              <ol><li><strong>Chega</strong> Rotinas de dados rodando</li><li><strong>O sistema faz</strong> Um monitoramento automático roda a cada 3 horas</li><li><strong>Sai</strong> A falha é encontrada em 80% menos tempo</li></ol>
+            </div>
+          </li>
+          <li class="caso">
+            <h3><button type="button" aria-expanded="true" aria-controls="caso3">Depender de alguém para ter um painel</button></h3>
+            <div class="cena-caso" id="caso3">
+              <p class="ganho">Sócios já criam os próprios painéis</p>
+              <div class="demo" aria-hidden="true"><p class="pedido"><span>Faturamento de cada mês</span></p><div class="colunas"><i style="--i:0;--h:38%"></i><i style="--i:1;--h:46%"></i><i style="--i:2;--h:42%"></i><i style="--i:3;--h:58%"></i><i style="--i:4;--h:54%"></i><i style="--i:5;--h:69%"></i><i style="--i:6;--h:78%"></i><i style="--i:7;--h:94%"></i></div><p class="selo">Só abre para quem tem acesso</p></div>
+              <ol><li><strong>Chega</strong> A ideia de um painel</li><li><strong>O sistema faz</strong> A IA segue o padrão que eu criei</li><li><strong>Sai</strong> O painel já nasce com controle de acesso</li></ol>
+            </div>
+          </li>
+          <li class="caso">
+            <h3><button type="button" aria-expanded="true" aria-controls="caso4">Decidir no escuro</button></h3>
+            <div class="cena-caso" id="caso4">
+              <p class="ganho">Decisões sobre produtos com base em números</p>
+              <div class="demo simula">
+                <label for="custo">E se o custo mudar? <output id="quanto">0%</output></label>
+                <input type="range" id="custo" min="-30" max="30" step="5" value="0">
+                <div class="tres"><div><i id="b-receita"></i><span>Receita</span></div><div><i id="b-custo"></i><span>Custo</span></div><div><i id="b-res"></i><span>Resultado</span></div></div>
+              </div>
+              <ol><li><strong>Chega</strong> Receita, custos e horas</li><li><strong>O sistema faz</strong> O painel mostra o resultado por produto</li><li><strong>Sai</strong> A pessoa testa cenários antes de decidir</li></ol>
+            </div>
+          </li>
+        </ul>
+
+        <h2 class="titulo">Na vida das pessoas</h2>
+        <p class="guia">Gosto de fazer as pessoas pensarem e de criar coisas que fazem bem para a vida delas.</p>
+        <div class="gente">
+          <article><img src="img/cafunezin.webp" width="1600" height="1000" loading="lazy" alt=""><h3>Uma carta animada com a sua família dentro</h3><p>No Cafunezin, qualquer pessoa cria os personagens, escreve as lembranças e manda por link. Não precisa saber desenhar.</p><a class="botao" href="https://cafunezin.com.br" target="_blank" rel="noopener">Abrir o Cafunezin<span class="so-leitor"> (abre em outra aba)</span></a></article>
+          <article><img src="img/palco.webp" width="1120" height="720" loading="lazy" alt=""><h3>Um coro de 50 vozes na ponta do dedo</h3><p>Mixar o coro da minha banda dava trabalho demais. No Palco, é só arrastar cada voz para o lugar e ouvir a diferença.</p><a class="botao" href="#palco">Experimentar o Palco</a></article>
+          <article><img src="img/enredia.webp" width="1280" height="800" loading="lazy" alt=""><h3>Um currículo para quem trava ao falar de si</h3><p>No Enredia, a pessoa conta a história do jeito dela. A IA organiza e sugere, e ela decide o que entra.</p><a class="botao" href="https://enredia.pages.dev" target="_blank" rel="noopener">Abrir o Enredia<span class="so-leitor"> (abre em outra aba)</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="carreira" class="faixa carreira">
+      <h2 class="titulo">Carreira</h2>
+      <ol class="linha">
+        <li>
+          <div class="casa"><h3>Procfit</h3><p>Desde outubro de 2024. Três cargos em dois anos.</p></div>
+          <ol class="cargos">
+            <li><h4>Analista Programador</h4><p class="quando">outubro de 2026 até hoje</p><ul><li>Implantei o fechamento mensal de dados: cada mês tem histórico e passa pela liberação da Contabilidade.</li><li>Desenvolvi o painel que mostra o resultado de cada produto e as projeções de faturamento e caixa.</li><li>Tomei a frente de criar um padrão para fazer painéis com a IA que a empresa já oferece. Sócios já criam os próprios.</li></ul></li>
+            <li><h4>Programador SQL Sênior</h4><p class="quando">dezembro de 2025 a outubro de 2026</p><ul><li>Estruturei a base de dados e os primeiros painéis executivos da Controladoria.</li><li>Juntei faturamento, custos, pessoas e ponto numa fonte única.</li><li>Mais de 12 diretores, gerentes e gestores usam os painéis.</li></ul></li>
+            <li><h4>Programador SQL</h4><p class="quando">outubro de 2024 a dezembro de 2025</p><ul><li>Automatizei um envio de dados que tomava cerca de 8 horas. Hoje leva menos de 30 minutos.</li><li>Fiz painéis que demoravam minutos abrirem em segundos.</li><li>Criei um validador que cortou mais de 60% do tempo para implementar integrações.</li><li>Automatizei rotinas com Python e low-code, com 80% menos trabalho manual.</li><li>Criei um monitoramento que cortou mais de 80% do tempo para achar uma falha.</li></ul></li>
+          </ol>
+        </li>
+        <li>
+          <div class="casa"><h3>Guará Júnior</h3></div>
+          <ol class="cargos"><li><h4>Desenvolvedor full stack</h4><p class="quando">maio a dezembro de 2023</p><p>Liderei a equipe que criou o ERP da empresa júnior, da coleta de requisitos à entrega.</p></li></ol>
+        </li>
+        <li>
+          <div class="casa"><h3>As Maravilhas do Mundo</h3></div>
+          <ol class="cargos"><li><h4>Desenvolvedor web</h4><p class="quando">janeiro a dezembro de 2023</p><p>Entregamos 4 softwares em um ano. No ano anterior, nenhum tinha saído.</p></li></ol>
+        </li>
+      </ol>
+    </section>
+
+    <section id="projetos" class="faixa projetos">
+      <h2 class="titulo">Projetos</h2>
+      <div class="pilha">
+
+      <article class="projeto" id="palco">
+        <div class="texto">
+          <h3>Palco</h3>
+          <p>Plugin de áudio para mixar um coro arrastando as vozes no palco. Teste aqui: ligue o som e mova as vozes.</p>
+          <p class="feito">C++20, JUCE, VST3</p>
+          <button class="botao" id="tocar" type="button" aria-pressed="false">Ouvir o coro</button>
+        </div>
+        <div class="cena" id="cena">
+          <svg viewBox="0 0 200 120" preserveAspectRatio="none" aria-hidden="true">
+            <ellipse cx="100" cy="120" rx="34" ry="36"/><ellipse cx="100" cy="120" rx="66" ry="70"/><ellipse cx="100" cy="120" rx="98" ry="104"/>
+          </svg>
+          <span class="dica cima">longe: mais baixo e abafado</span>
+          <span class="dica baixo">você</span>
+        </div>
+      </article>
+
+      <article class="projeto cafune">
+        <div class="texto">
+          <h3>Cafunezin</h3>
+          <p>Transforma lembranças numa carta animada com a família dentro, pronta para mandar por link.</p>
+          <p class="feito">React, TypeScript, Tailwind</p>
+          <a class="botao" href="https://cafunezin.com.br" target="_blank" rel="noopener">Abrir o Cafunezin<span class="so-leitor"> (abre em outra aba)</span></a>
+        </div>
+        <div class="moldura">
+          <img src="img/cafunezin.webp" width="1600" height="1000" loading="lazy" alt="Página inicial do Cafunezin, com um jardim ilustrado e personagens">
+          <button class="bolinha" id="bolinha" type="button" aria-label="Fazer um carinho na bolinha do Cafunezin">
+            <svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="coracao" d="M0 9C-16 -1 -11 -13 -4 -11.5C-1.5 -11 0 -8.5 0 -7C0 -8.5 1.5 -11 4 -11.5C11 -13 16 -1 0 9Z" fill="#e2604f" style="--x:-92px;--y:-34px;--t:1.1;--g:-18deg;--d:0.10s"/><path class="coracao" d="M0 9C-16 -1 -11 -13 -4 -11.5C-1.5 -11 0 -8.5 0 -7C0 -8.5 1.5 -11 4 -11.5C11 -13 16 -1 0 9Z" fill="#d9577e" style="--x:88px;--y:-46px;--t:0.95;--g:16deg;--d:0.19s"/><path class="coracao" d="M0 9C-16 -1 -11 -13 -4 -11.5C-1.5 -11 0 -8.5 0 -7C0 -8.5 1.5 -11 4 -11.5C11 -13 16 -1 0 9Z" fill="#f2994a" style="--x:-74px;--y:-72px;--t:0.8;--g:12deg;--d:0.28s"/><path class="coracao" d="M0 9C-16 -1 -11 -13 -4 -11.5C-1.5 -11 0 -8.5 0 -7C0 -8.5 1.5 -11 4 -11.5C11 -13 16 -1 0 9Z" fill="#b93a56" style="--x:100px;--y:4px;--t:1.15;--g:20deg;--d:0.37s"/><path class="coracao" d="M0 9C-16 -1 -11 -13 -4 -11.5C-1.5 -11 0 -8.5 0 -7C0 -8.5 1.5 -11 4 -11.5C11 -13 16 -1 0 9Z" fill="#f27f8c" style="--x:-104px;--y:14px;--t:0.9;--g:-10deg;--d:0.46s"/><path class="coracao" d="M0 9C-16 -1 -11 -13 -4 -11.5C-1.5 -11 0 -8.5 0 -7C0 -8.5 1.5 -11 4 -11.5C11 -13 16 -1 0 9Z" fill="#c9543a" style="--x:62px;--y:-78px;--t:0.85;--g:-14deg;--d:0.55s"/><g class="rola"><g class="corpo">
+              <path d="M58 38C54 20 66 8 77 13C86 18 81 29 72 26" stroke="#ff9f85" stroke-width="10"/><path d="M60 32C93 32 110 54 110 76C110 100 91 110 60 110S10 100 10 76C10 54 27 32 60 32Z" fill="#ff9f85"/>
+              <g class="bochecha" fill="#f2705f"><ellipse cx="27" cy="88" rx="8" ry="5"/><ellipse cx="93" cy="88" rx="8" ry="5"/></g>
+              <path class="fechado" d="M34 74q8 9.6 16 0M70 74q8 9.6 16 0" stroke="#5b2b2e" stroke-width="7"/>
+              <g class="aberto"><ellipse cx="42" cy="75" rx="9" ry="11" fill="#5b2b2e"/><circle cx="45" cy="70.5" r="3.4" fill="#fff"/><ellipse cx="78" cy="75" rx="9" ry="11" fill="#5b2b2e"/><circle cx="81" cy="70.5" r="3.4" fill="#fff"/></g>
+            </g></g></svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="projeto enredia">
+        <canvas id="onda" aria-hidden="true"></canvas>
+        <div class="texto">
+          <h3>Enredia</h3>
+          <p>Transforma a história de cada pessoa num perfil profissional. A IA sugere, a pessoa decide. Em versão de teste.</p>
+          <p class="feito">React, TypeScript, Supabase, Cloudflare</p>
+          <a class="botao" href="https://enredia.pages.dev" target="_blank" rel="noopener">Abrir o Enredia<span class="so-leitor"> (abre em outra aba)</span></a>
+        </div>
+        <img src="img/enredia.webp" width="1280" height="800" loading="lazy" alt="Página inicial do Enredia, com um exemplo de sugestão da IA">
+      </article>
+
+      <article class="projeto escreve">
+        <div class="texto">
+          <h3>Write Insonia</h3>
+          <p>Leva uma música do primeiro acorde até a estrutura pronta para gravar, com harmonia, letra e arranjo no mesmo lugar.</p>
+          <p class="feito">React, TypeScript, Fastify, Postgres</p>
+        </div>
+        <figure>
+          <div class="moldura"><img src="img/write-insonia.webp" width="1600" height="950" loading="lazy" alt="Estúdio do Write Insonia com acordes, voz, baixo, bateria e letra em faixas"><div class="faixas" aria-hidden="true"><i id="agulha"></i></div></div>
+          <figcaption>Protótipo da tela de estúdio, com música de exemplo</figcaption>
+        </figure>
+      </article>
+
+      </div>
+
+      <h3 class="titulo-menor">Também fiz</h3>
+      <ul class="mais-lista">
+        <li><h4>ERP da Guará Júnior</h4><p>Finanças, projetos, clientes e contratos num só sistema. Foi meu TCC.</p><p class="feito">Java, Spring Boot, React, MySQL</p></li>
+        <li><h4><a href="https://gospelcontabil.com.br/">Gospel Contábil</a></h4><p>Site de um escritório de contabilidade para igrejas e ONGs.</p><p class="feito">Freela</p></li>
+        <li><h4><a href="https://github.com/gsohz/boraJogarOque">Bora jogar o quê?</a></h4><p>Mostra os jogos que a turma tem em comum na Steam, na Epic e na GOG.</p><p class="feito">Node.js, código aberto</p></li>
+        <li><h4>CRM e gestão de clínica</h4><p>Reúne as vendas de representantes, e a agenda, o estoque e o financeiro de psicólogos.</p><p class="feito">TypeScript, Prisma, Supabase</p></li>
+        <li><h4>Fiscal de fidelidade</h4><p>Bot do Telegram que confere se a imagem feita por IA bate com o anúncio original.</p><p class="feito">Node.js, Gemini, ffmpeg</p></li>
+      </ul>
+    </section>
+
+    <section class="base-fundo">
+      <div class="faixa base">
+        <div>
+          <h2>Formação</h2>
+          <ul>
+            <li><strong>MBA em Gestão de Projetos e Processos em TI</strong> Anhanguera, 2026</li>
+            <li><strong>Pós em Ciência de Dados e Analytics Avançados</strong> Anhanguera, 2025 a 2026</li>
+            <li><strong>Análise e Desenvolvimento de Sistemas</strong> IFSP, 2021 a 2023</li>
+            <li><strong>Técnico em Eletrônica</strong> ETEC, 2018 a 2020</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Com o que trabalho</h2>
+          <ul>
+            <li><strong>Processos</strong> Identificação e melhoria de processos, gestão de projetos</li>
+            <li><strong>Dados</strong> SQL Server, OLAP, ETL, Power BI</li>
+            <li><strong>Automação</strong> Python, low-code, Claude Code, MCP</li>
+            <li><strong>Desenvolvimento</strong> TypeScript, React, Node.js, Java, PHP</li>
+            <li><strong>Entrega</strong> Azure DevOps, Supabase, Cloudflare</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="contato">
+    <div class="faixa">
+      <h2>Qual tarefa eu tiro do seu caminho?</h2>
+      <p>Me conte o que trava a sua semana. Falo português e inglês.</p>
+      <div class="acoes">
+        <a class="botao" href="mailto:ga.ferreira.desouza@gmail.com">Mandar e-mail</a>
+        <a class="botao vazado" href="https://www.linkedin.com/in/gabsouza4/">LinkedIn</a>
+        <a class="botao vazado" href="https://github.com/gsohz">GitHub</a>
+      </div>
+      <p>ga.ferreira.desouza@gmail.com</p>
+    </div>
+  </footer>
+</body>
+</html>
